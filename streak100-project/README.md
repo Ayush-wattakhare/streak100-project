@@ -186,8 +186,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👨‍💻 Author
-
-Your Name - [@your_twitter](https://twitter.com/your_twitter)
+Ayush Wattakhare
 
 ## 🙏 Acknowledgments
 
