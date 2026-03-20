@@ -1,0 +1,426 @@
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE STYLES FOR MOBILE & DESKTOP
+   ═══════════════════════════════════════════════════════════ */
+
+/* Base responsive utilities */
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+/* Mobile-first approach */
+@media (max-width: 768px) {
+  /* Typography scaling */
+  html {
+    font-size: 14px;
+  }
+
+  /* Container padding */
+  body {
+    padding: 0 !important;
+  }
+
+  /* Auth page mobile */
+  .auth-container {
+    padding: 16px !important;
+    min-height: 100vh;
+  }
+
+  .auth-card {
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .auth-title {
+    font-size: 24px !important;
+  }
+
+  /* Main layout mobile */
+  .main-container {
+    padding: 12px !important;
+    padding-bottom: 80px !important; /* Space for bottom nav */
+  }
+
+  /* Cards */
+  .card {
+    border-radius: 14px !important;
+    padding: 14px !important;
+  }
+
+  .card-large {
+    padding: 16px !important;
+  }
+
+  /* Bottom navigation */
+  .bottom-nav {
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    padding: 10px 8px !important;
+    background: rgba(15, 15, 28, 0.95) !important;
+    backdrop-filter: blur(10px) !important;
+    border-top: 1px solid #1e1e32 !important;
+    z-index: 100 !important;
+  }
+
+  .bottom-nav-item {
+    flex: 1 !important;
+    padding: 8px 4px !important;
+    font-size: 11px !important;
+  }
+
+  /* Challenge cards */
+  .challenge-card {
+    margin-bottom: 12px !important;
+  }
+
+  .challenge-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+
+  /* Stats grid */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  /* Progress ring */
+  .progress-ring {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  /* Buttons */
+  .btn {
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+  }
+
+  .btn-small {
+    padding: 7px 12px !important;
+    font-size: 11px !important;
+  }
+
+  /* Input fields */
+  input, textarea {
+    font-size: 16px !important; /* Prevents zoom on iOS */
+    padding: 10px 12px !important;
+  }
+
+  /* Modal/Overlay */
+  .modal {
+    width: 95% !important;
+    max-width: 95% !important;
+    margin: 10px !important;
+    max-height: 90vh !important;
+    overflow-y: auto !important;
+  }
+
+  .modal-content {
+    padding: 16px !important;
+  }
+
+  /* Challenge detail */
+  .challenge-detail-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+  }
+
+  .challenge-tabs {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .challenge-tab {
+    min-width: 80px !important;
+    font-size: 12px !important;
+  }
+
+  /* Leaderboard */
+  .leaderboard-item {
+    padding: 10px !important;
+  }
+
+  .leaderboard-rank {
+    font-size: 14px !important;
+  }
+
+  /* Chat */
+  .chat-container {
+    height: calc(100vh - 200px) !important;
+  }
+
+  .chat-message {
+    max-width: 85% !important;
+    padding: 10px 12px !important;
+    font-size: 13px !important;
+  }
+
+  .chat-input {
+    padding: 10px !important;
+    gap: 8px !important;
+  }
+
+  /* Friends list */
+  .friend-item {
+    padding: 12px !important;
+  }
+
+  .friend-avatar {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  /* Profile */
+  .profile-header {
+    flex-direction: column !important;
+    text-align: center !important;
+    padding: 20px 16px !important;
+  }
+
+  .profile-avatar {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .profile-stats {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  /* Badge grid */
+  .badge-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  /* Explore filters */
+  .filter-row {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+
+  .filter-chip {
+    padding: 6px 12px !important;
+    font-size: 11px !important;
+  }
+
+  /* Create challenge form */
+  .form-row {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  .form-col {
+    width: 100% !important;
+  }
+
+  /* Duration slider */
+  .duration-presets {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 6px !important;
+  }
+
+  .duration-preset {
+    padding: 8px 4px !important;
+    font-size: 11px !important;
+  }
+
+  /* Toast notifications */
+  .toast {
+    bottom: 90px !important;
+    left: 10px !important;
+    right: 10px !important;
+    transform: none !important;
+    font-size: 13px !important;
+  }
+
+  /* Hide on mobile */
+  .hide-mobile {
+    display: none !important;
+  }
+
+  /* Stack on mobile */
+  .mobile-stack {
+    flex-direction: column !important;
+  }
+
+  /* Full width on mobile */
+  .mobile-full {
+    width: 100% !important;
+  }
+
+  /* Smaller text on mobile */
+  .mobile-text-sm {
+    font-size: 12px !important;
+  }
+
+  /* Smaller padding on mobile */
+  .mobile-p-sm {
+    padding: 12px !important;
+  }
+
+  /* Voice call grid */
+  .call-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  /* AI Coach tips */
+  .ai-tip {
+    padding: 12px !important;
+    font-size: 13px !important;
+  }
+
+  /* Calendar */
+  .calendar-grid {
+    gap: 4px !important;
+  }
+
+  .calendar-day {
+    width: 32px !important;
+    height: 32px !important;
+    font-size: 11px !important;
+  }
+
+  /* Search bar */
+  .search-bar {
+    padding: 10px 12px !important;
+  }
+
+  /* Level bar */
+  .level-bar {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+
+  /* Reminder time picker */
+  .time-picker {
+    width: 100% !important;
+  }
+}
+
+/* Tablet (768px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .main-container {
+    max-width: 720px !important;
+    margin: 0 auto !important;
+    padding: 20px !important;
+  }
+
+  .challenge-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+
+/* Desktop (1024px+) */
+@media (min-width: 1025px) {
+  .main-container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 32px !important;
+  }
+
+  .challenge-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+
+  .hide-desktop {
+    display: none !important;
+  }
+
+  /* Desktop-specific enhancements */
+  .card:hover {
+    transform: translateY(-2px);
+    transition: transform 0.2s;
+  }
+
+  .btn:hover {
+    opacity: 0.9;
+    transition: opacity 0.2s;
+  }
+}
+
+/* Large desktop (1440px+) */
+@media (min-width: 1440px) {
+  .main-container {
+    max-width: 1400px !important;
+  }
+
+  .challenge-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  button, a, .clickable {
+    min-height: 44px !important; /* iOS touch target size */
+    min-width: 44px !important;
+  }
+
+  input, textarea, select {
+    font-size: 16px !important; /* Prevents zoom on iOS */
+  }
+}
+
+/* Landscape mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+  .main-container {
+    padding-bottom: 70px !important;
+  }
+
+  .modal {
+    max-height: 85vh !important;
+  }
+
+  .chat-container {
+    height: calc(100vh - 150px) !important;
+  }
+}
+
+/* Safe area insets for notched devices */
+@supports (padding: max(0px)) {
+  .bottom-nav {
+    padding-bottom: max(10px, env(safe-area-inset-bottom)) !important;
+  }
+
+  .main-container {
+    padding-left: max(12px, env(safe-area-inset-left)) !important;
+    padding-right: max(12px, env(safe-area-inset-right)) !important;
+  }
+}
+
+/* Dark mode support (if needed) */
+@media (prefers-color-scheme: dark) {
+  /* Already dark by default */
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  .bottom-nav,
+  .btn,
+  .chat-input {
+    display: none !important;
+  }
+}
